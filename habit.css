@@ -1,18 +1,18 @@
-.nutri .habit-hero{position:relative;width:min(1360px,calc(100% - 64px));margin-block:24px 48px;min-height:0;padding:0;gap:0;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;background:#2c211d;color:#fcf3e5}
+.nutri .habit-hero{position:relative;width:min(1360px,calc(100% - 64px));margin-block:24px 48px;min-height:0;padding:0;gap:0;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;background:#75c9f1;color:#122f35}
 .nutri .habit-hero>div:first-child{padding:clamp(31px,5.2vw,78px);align-self:center}
-.nutri .habit-hero .label{color:#f4c2a3;letter-spacing:.15em}
+.nutri .habit-hero .label{color:#224b4e;letter-spacing:.15em}
 .nutri .habit-hero h1{font-size:clamp(3.35rem,5.8vw,6.5rem);text-transform:none;line-height:.92;max-width:10ch;overflow-wrap:anywhere;text-wrap:balance}
-.nutri .habit-hero .lead{font-size:clamp(1.03rem,1.5vw,1.29rem);color:#f1dfcf;line-height:1.48}
-.nutri .habit-hero .hero-media{isolation:isolate;height:auto;min-height:640px;border-radius:0;background:#5c5540}
+.nutri .habit-hero .lead{font-size:clamp(1.03rem,1.5vw,1.29rem);color:#17343c;line-height:1.48}
+.nutri .habit-hero .hero-media{isolation:isolate;height:auto;min-height:640px;border-radius:0;background:#8b9e67}
 .habit-hero .hero-media img{transition:transform .5s ease,filter .5s ease;object-position:center 59%}
 .habit-hero[data-habit="activity"] img{transform:scale(1.12);filter:saturate(.74) brightness(.85)}
 .habit-hero[data-habit="emotion"] img{transform:scale(1.05);filter:saturate(.59) sepia(.2) brightness(.9)}
-.habit-panel{position:absolute;z-index:1;left:0;right:0;bottom:0;background:#f8eadb;color:#30211d;padding:20px 26px;border-top:1px solid #b69c81}
-.habit-panel p{margin:0}.nutri .habit-hero .habit-panel .label{color:#74362a}
+.habit-panel{position:absolute;z-index:1;left:0;right:0;bottom:0;background:#fff6df;color:#163a35;padding:20px 26px;border-top:1px solid #9fb688}
+.habit-panel p{margin:0}.nutri .habit-hero .habit-panel .label{color:#32523b}
 .habit-panel strong{display:block;font:400 clamp(1.25rem,2.15vw,2rem)/1.12 Georgia,serif;margin:.18em 0 .25em}
 .habit-choices{border:0;padding:0;margin:25px 0;min-width:0}.habit-choices legend{font-size:15px;font-weight:700;margin-bottom:8px}
-.nutri .habit-choices button{font-size:15px;padding:8px 13px;margin:0 4px 6px 0;border-radius:2px;background:transparent;color:#f8eee2;border:1px solid #b8977e}
-.nutri .habit-choices button[aria-pressed="true"],.nutri .habit-hero .cta{background:#f1bb91;color:#2c211d;border-color:#f1bb91}
-.nutri .habit-hero :focus-visible{outline-color:#ffc59b}
+.nutri .habit-choices button{font-size:15px;padding:8px 13px;margin:0 4px 6px 0;border-radius:2px;background:transparent;color:#17343c;border:1px solid #31574b}
+.nutri .habit-choices button[aria-pressed="true"],.nutri .habit-hero .cta{background:#fee795;color:#17343c;border-color:#fee795}
+.nutri .habit-hero :focus-visible{outline-color:#15352b}
 @media(max-width:760px){.nutri .habit-hero{grid-template-columns:1fr;width:calc(100% - 24px);margin-block:12px 26px}.nutri .habit-hero>div:first-child{padding:27px 20px}.nutri .habit-hero h1{font-size:clamp(2.75rem,10vw,4.6rem);max-width:none}.nutri .habit-hero .hero-media{min-height:400px}.habit-panel{padding:13px 16px}}
 @media(prefers-reduced-motion:reduce){.habit-hero .hero-media img{transition:none}}
